@@ -47,7 +47,7 @@ def train_bot(cat_name, render: int = -1):
     
     # NOTE (to self): Play around with these values to see what shows up to be optimal
     alpha = 0.15
-    gamma = 0.95
+    gamma = 0.90
     epsilon = 1.0
     epsilonMin = 0.01
     epsilonDecay = 0.9992
